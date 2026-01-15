@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painéis FF - Compre Já!</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #1a1a1a;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(90deg, #ff4757, #ffa502);
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        /* Container principal */
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Seção de produtos */
+        .produtos {
+            margin-bottom: 50px;
+        }
+
+        .produtos h2 {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 30px;
+            color: #ffa502;
+            border-bottom: 2px solid #ff4757;
+            padding-bottom: 10px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #2d2d2d;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            border: 3px solid #ff4757;
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #ffa502;
+        }
+
+        .card p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .preco {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #28a745;
+            margin-bottom: 20px;
+        }
+
+        /* Botão principal */
+        .btn {
+            background: linear-gradient(90deg, #ff4757, #ffa502);
+            color: #fff;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 12px rgba(255,71,87,0.5);
+        }
+
+        /* Seção de vantagens */
+        .vantagens {
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .vantagens h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #ffa502;
+            border-bottom: 2px solid #ff4757;
+            padding-bottom: 10px;
+        }
+
+        .vantagens ul {
+            list-style: none;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .vantagens li {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .vantagens li::before {
+            content: "✅";
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        /* Seção de termos */
+        .termos {
+            background-color: #2d2d2d;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            margin-bottom: 30px;
+        }
+
+        .termos h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #ffa502;
+            text-align: center;
+        }
+
+        .termos p {
+            font-size: 1rem;
+            margin-bottom: 10px;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #ff4757;
+            text-align: center;
+            padding: 20px;
+            font-size: 1rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .produtos h2, .vantagens h2, .termos h2 {
+                font-size: 1.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <h1>PAINÉIS FREE FIRE</h1>
+        <p>Os melhores painéis para você dominar o jogo! 🎮</p>
+    </header>
+
+    <!-- Container Principal -->
+    <div class="container">
+        <!-- Seção de Produtos -->
+        <section class="produtos">
+            <h2>NOSSOS PAINÉIS</h2>
+            <div class="cards">
+                <div class="card">
+                     
+                    <h3>Painel Básico</h3>
+                    <p>Recursos essenciais para iniciantes no jogo</p>
+                    <div class="preco">R$ 2,90</div>
+                    <a href="https://discord.gg/NTnU6cmwg" class="btn">Abrir Ticket</a>
+                </div>
+
+                <div class="card">
+                   
+                    <h3>Painel Intermediário</h3>
+                    <p>Funcionalidades avançadas para jogadores experientes</p>
+                    <div class="preco">R$ 5,90</div>
+                    <a href="https://discord.gg/NTnU6cmwg" class="btn">Abrir Ticket</a>
+                </div>
+
+                <div class="card">
+              
+                    <h3>Painel Premium</h3>
+                    <p>Todos os recursos + atualizações mensais grátis</p>
+                    <div class="preco">R$ 10,90</div>
+                    <a href="https://discord.gg/NTnU6cmwg" class="btn">Abrir Ticket</a>
+                </div>
+
+                <div class="card">
+                    
+                    <h3>Painel Personalizado</h3>
+                    <p>Desenvolvido conforme suas necessidades específicas</p>
+                    <div class="preco">Consultar Preço</div>
+                    <a href="https://discord.gg/NTnU6cmwg" class="btn">Abrir Ticket</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Vantagens -->
+        <section class="vantagens">
+            <h2>POR QUE COMPRAR COM A GENTE?</h2>
+            <ul>
+                <li>Entrega em até 24 horas úteis</li>
+                <li>Suporte técnico especializado</li>
+                <li>Garantia de funcionamento permanente </li>
+                <li>Descontos exclusivos para boosters do servidor</li>
+                <li>Atualizações gratuitas para painéis premium</li>
+                <li>Nenhum risco de banimento </li>
+            </ul>
+        </section>
+
+        <!-- Seção de Termos -->
+        <section class="termos">
+            <h2>TERMOS BÁSICOS</h2>
+            <p>✅ Ao comprar, você concorda com os termos completos do nosso servidor Discord.</p>
+            <p>❌ Não nos responsabilizamos por uso indevido dos painéis ou penalidades por violação das regras do jogo.</p>
+            <p>💸 Não há devoluções após entrega, exceto em caso de falha por nossa parte.</p>
+            <p>📞 Para dúvidas, abra um ticket no nosso servidor ou entre em contato com o staff.</p>
+        </section>
+
+        <!-- Botão Principal -->
+        <div style="text-align: center; margin-bottom: 30px;">
+            <a href="https://discord.gg/NTnU6cmwg" class="btn" style="font-size: 1.3rem; padding: 15px 30px;">IR PARA O SERVIDOR</a>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 Painéis FF - Todos os direitos reservados | <a href="https://discord.gg/NTnU6cmwg" style="color: #fff; text-decoration: underline;">Servidor Discord</a></p>
+    </footer>
+</body>
+</html>
